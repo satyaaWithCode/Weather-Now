@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+
+/* small UI polish */
+html, body, #root { height: 100%; }
+body { @apply bg-gradient-to-b from-slate-50 to-white text-slate-800; }
+
+.card {
+  @apply bg-white/90 backdrop-blur-md shadow-lg rounded-2xl p-5;
+}
+
+
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-gradient-to-b from-blue-50 via-sky-100 to-white text-slate-800 font-sans;
+}
+
+/* glass effect for all cards */
+.card {
+  @apply bg-white/30 backdrop-blur-lg border border-white/40 shadow-lg rounded-3xl p-6 transition-transform duration-300 hover:scale-[1.01];
+}
+
+/* nice text glow for main temp */
+.glow-text {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+}
+
+/* search input */
+input::placeholder {
+  color: #94a3b8;
+}
+
+button {
+  @apply transition-all duration-200;
+}
+button:hover {
+  @apply scale-105;
+}
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ====== GLOBAL STYLE ====== */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-gradient-to-b from-sky-200 via-blue-100 to-indigo-100 text-slate-800;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ====== GLASS EFFECT ====== */
+.card {
+  @apply bg-white/30 backdrop-blur-lg border border-white/50 rounded-3xl shadow-xl p-6 transition-all duration-500;
+}
+
+.card:hover {
+  @apply scale-[1.02] shadow-2xl;
+}
+
+/* ====== ANIMATED CLOUDS ====== */
+.cloud {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  filter: blur(40px);
+  animation: float 40s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateX(-10%) translateY(0); }
+  50% { transform: translateX(110%) translateY(10%); }
+  100% { transform: translateX(-10%) translateY(0); }
+}
+
+/* ====== TEXT STYLE ====== */
+.glow-text {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+}
+
+/* ====== SEARCH INPUT ====== */
+input::placeholder {
+  color: #94a3b8;
+}
+
+
+@keyframes cloud {
+  0% {
+    transform: translateX(-20%);
+  }
+  100% {
+    transform: translateX(120%);
+  }
+}
+
+.animate-cloud {
+  animation-name: cloud;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes rain {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(800%);
+    opacity: 0.2;
+  }
+}
+
+.animate-rain {
+  animation-name: rain;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes cloud {
+  0% { transform: translateX(-25%); }
+  100% { transform: translateX(120%); }
+}
+.animate-cloud {
+  animation: cloud linear infinite;
+}
+
+@keyframes rain {
+  0% { transform: translateY(-100%); opacity: 0.6; }
+  100% { transform: translateY(800%); opacity: 0.1; }
+}
+.animate-rain {
+  animation: rain linear infinite;
+}
+
+
+
+/* ====== GLOBAL DARK MODE ====== */
+html, body, #root {
+  height: 100%;
+}
+body {
+  @apply bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 text-slate-100;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ====== GLASS EFFECT ====== */
+.card {
+  @apply bg-white/5 backdrop-blur-lg rounded-2xl shadow-xl p-6 border border-white/10;
+}
+
+h1, h2, h3 {
+  @apply text-slate-50;
+}
+
+/* ====== CHART TOOLTIP ====== */
+.recharts-tooltip-wrapper {
+  backdrop-filter: blur(12px);
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+  color: #fff;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { background: #475569; border-radius: 4px; } 
+
+
+/* small UI polish */
+html, body, #root { height: 100%; }
+body { @apply bg-gradient-to-b from-slate-50 to-white text-slate-800; }
+
+.card {
+  @apply bg-white/90 backdrop-blur-md shadow-lg rounded-2xl p-5;
+}
